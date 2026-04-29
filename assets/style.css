@@ -1,0 +1,417 @@
+.navbar-nav {}
+
+.nav-link {
+  color: white !important;
+}
+
+.nav-item {
+  color: white !important;
+  font-weight: 600;
+}
+
+.navbackground {
+  background-color: #5e7c7e !important;
+
+}
+
+.nav-item-tab {
+  padding-left: 1%;
+  padding-bottom: 10%;
+}
+
+.custom-link {
+  color: #5e7c7e;
+  font-size: 18px;
+  font-weight: 600;
+
+
+}
+
+.custom-link:hover {
+  color: red;
+}
+
+.logo {
+  width: 90px;
+}
+
+.bg-color {
+  background-color: #5D7C7E !important;
+}
+
+.contact {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+.imgwithtxt {
+
+  height: 400px;
+  overflow-y: auto;
+
+}
+
+/* SLIDE SECTION   */
+
+.carousel-caption {
+  position: absolute;
+  top: 50%;
+  bottom: 50%;
+  left: 25%;
+  right: 25%;
+
+}
+
+.carousel-captio p {
+  font-size: 20px;
+}
+
+.carousel-caption h5 {
+  font-size: 34px;
+  font-weight: 900;
+  color: black;
+}
+
+.slide-btn {
+  background-color: #5D7C7E !important;
+
+}
+
+/* about us section  */
+
+.text-btn {
+  color: white !important;
+  background-color: #5D7C7E !important;
+}
+
+.text-dec {
+  color: #4E686A !important;
+  font-weight: bolder;
+}
+
+.text-num {
+  color: #2B3A3B !important;
+  font-weight: bolder;
+}
+
+/* style tabs of virus */
+
+.custom-section {
+  padding: 80px 0;
+  background-color: #f8f9fa;
+}
+
+.custom-section h2 {
+  color: #333;
+}
+
+.custom-section span {
+  color: #3498db;
+}
+
+.custom-section .nav-buttons .nav-link {
+  background-color: #3498db;
+  color: #fff;
+  border-radius: 20px;
+  margin: 5px;
+  border: 1px white;
+}
+
+.custom-section .nav-buttons .item-link.active {
+  background-color: #5D7C7E;
+  border-radius: 30px;
+  padding: 10px;
+  width: 150px;
+  color: white;
+  border: 0px;
+}
+
+.custom-section .tab-content {
+  margin-top: 20px;
+}
+
+
+.item-link {
+  background-color: #379aa1;
+  border-radius: 30px;
+  padding: 10px;
+  width: 150px;
+  color: white;
+  border: 0px;
+
+}
+
+.color-txt {
+  color: darkcyan !important;
+
+}
+
+.causes-h1 {
+  padding-bottom: 20px;
+}
+
+.ulsy {
+  font-size: 20px;
+  font-weight: 700;
+  padding-top: 20px;
+}
+
+.lipara {
+  font-size: 18px;
+}
+
+.malaria-txt {
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.head-txt {
+  color: darkcyan !important;
+  text-align: center;
+
+}
+
+.various {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.v-text {
+  padding-bottom: 25px;
+  padding-top: 25px;
+  text-align: center;
+}
+
+.feedh1 {
+  font-weight: 800;
+  font-size: 34px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.wise-test {
+  padding-top: 100px;
+}
+
+.imgtxt {
+  border-radius: 20px;
+  /* padding-top: 10px; */
+}
+
+.card {
+  border-style: none;
+  border: 0px !important;
+}
+
+
+.card-body {
+  flex: 1 1 auto !important;
+  padding: 1px  !important;
+}
+
+.cardparatop {
+  margin-top: 7% !important;
+}
+
+.cardparabot {
+  margin-bottom: 7% !important;
+}
+
+.cardtitle {
+  margin-top: 7% !important;
+}
+
+/* Footer Styling Start Here */
+
+.main-footer {
+  background-color: #5e7c7e !important;
+}
+
+.text-footer a {
+  text-decoration: none;
+  color: white;
+  line-height: 35px;
+  font-weight: 500;
+}
+
+.footer-last-text {
+  text-align: center;
+}
+
+.animate a:hover {
+  font: size 16px;
+  text-transform: capitalize;
+  color: darkslategray;
+  text-decoration: none;
+  font-weight: 500;
+  /* display: block; */
+  color: #bbbbbb;
+  transition: 0.5s ease;
+  padding-left: 10px;
+}
+
+.footerbg {
+  background-color: #5e7c7e;
+  color: white;
+
+}
+
+.h1footersec {
+  color: white !important;
+  font-weight: 700;
+
+}
+
+.parafooter {
+  color: white;
+  font-weight: 500;
+
+}
+
+.copywritetxt {
+  color: white;
+  padding-top: 50px;
+}
+
+/* Footer Styling End Here */
+
+@media screen and (min-width: 992px) {
+
+  .col-lg-7 {
+    flex: 0 0 auto;
+    width: 58.33333333%;
+    padding-top: 1px;
+  }
+
+  .footersub {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 90px;
+  }
+
+  .footerset {
+    width: 250px !important;
+    height: 49px;
+    padding-left: 10px;
+    margin-bottom: 15px;
+    margin-left: -7px;
+  }
+
+  .submitbtn {
+    background: transparent;
+    color: #fff;
+    width: 150px;
+    border: 0.5px solid #e1e1e1;
+    padding: 10px 30px;
+    height: 48px;
+    margin-left: 10px;
+  }
+}
+
+@media screen and (min-width: 786px) {
+
+  .col-lg-7 {
+    flex: 0 0 auto;
+    width: 58.33333333%;
+    padding-top: 1px;
+  }
+
+  .footersub {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 90px;
+  }
+
+  .footerset {
+    width: 250px !important;
+    height: 49px;
+    padding-left: 10px;
+    margin-bottom: 15px;
+    margin-left: -7px;
+  }
+
+  .submitbtn {
+    background: transparent;
+    color: #fff;
+    width: 150px;
+    border: 0.5px solid #e1e1e1;
+    padding: 10px 30px;
+    height: 48px;
+    margin-left: 10px;
+  }
+}
+
+/* .contact pages  */
+
+.main-con {}
+
+.sub-con {
+  height: 435px;
+  border-radius: 20px;
+  border: 0.3px solid black;
+  background-color: white;
+  margin-top: 47px;
+  padding: 60px;
+
+}
+
+.form-label {
+  /* border-style: none; */
+}
+
+.con {
+  /* height: 100px; */
+  width: 550px !important;
+  text-align: center;
+  /* border-style: none; */
+  margin-left: px;
+
+}
+
+
+.mini-con {
+  display: flex;
+  justify-content: center;
+}
+
+.con-btn {
+  width: 300px !important;
+  /* margin-left: 62px; */
+  margin-top: 20px !important;
+  border-radius: none;
+  background-color: #5D7C7E !important;
+  color: white !important;
+}
+
+.sec-con {
+  text-align: center;
+  padding-top: 40px;
+
+
+}
+
+.form-label {
+  padding-top: 15px;
+}
+
+.sec-con h2 {
+  font-size: 28px;
+  font-weight: 800;
+  font-family: sans-serif;
+}
+
+.feedback {
+  height: 150px;
+}
+
+.map {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.damage{
+  text-transform: uppercase;
+}

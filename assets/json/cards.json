@@ -1,0 +1,23 @@
+var viruscard=[
+    {
+        "pic":"images/covid.png",
+        "title":"CORONA VIRUS",
+        "para":"The coronavirus, SARS-CoV-2, emerged in late 2019, causing the global COVID-19 pandemic. Its transmission through respiratory droplets highlights the importance of widespread vaccination and preventive measures for controlling its spread......",        
+        "btn":"Learn More"
+    },
+    {
+        "pic":"images/dengue.png",
+        "title":"DENGUE VIRUS",
+        "para":"The coronavirus, SARS-CoV-2, emerged in late 2019, causing the global COVID-19 pandemic. Its transmission through respiratory droplets highlights the importance of widespread vaccination and preventive measures for controlling its spread......",        
+        "btn":"Learn More"
+    },
+    {
+        "pic":"images/malaria.png",
+        "title":"MALARIA VIRUS",
+        "para":"The coronavirus, SARS-CoV-2, emerged in late 2019, causing the global COVID-19 pandemic. Its transmission through respiratory droplets highlights the importance of widespread vaccination and preventive measures for controlling its spread......",        
+        "btn":"Learn More"
+    },
+   
+   
+    
+]
